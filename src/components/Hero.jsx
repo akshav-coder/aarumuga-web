@@ -25,7 +25,7 @@ const Hero = () => {
       </div>
 
       <div className="container mx-auto px-4 py-16 md:py-24 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid lg:grid-cols-[1fr_1.5fr] gap-12 items-center">
           {/* Left: Content */}
           <div className="text-center lg:text-left space-y-8">
             {/* Badge */}
@@ -92,15 +92,15 @@ const Hero = () => {
 
           {/* Right: Product Image */}
           <div className="flex justify-center lg:justify-end relative">
-            <div className="relative w-full max-w-2xl">
+            <div className="relative w-full">
               {/* Glow effect behind image */}
               <div className="absolute inset-0 bg-gradient-to-r from-primary-400 to-orange-400 rounded-full blur-3xl opacity-30 -z-10 transform scale-110"></div>
 
               <div className="relative transform hover:scale-105 transition-transform duration-500">
                 <img
-                  src="/images/final11.png"
+                  src="/images/final111.png"
                   alt="Aarumuga Seedless Tamarind Paste"
-                  className="w-full h-auto drop-shadow-2xl"
+                  className="w-full h-auto drop-shadow-2xl scale-110"
                 />
               </div>
             </div>
