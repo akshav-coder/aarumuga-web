@@ -3,8 +3,7 @@ export const translations = {
     hero: {
       title: "Aarumuga",
       subtitle: "Seedless Tamarind Paste",
-      description:
-        "Premium quality. No preservatives. FSSAI certified.",
+      description: "Premium quality. No preservatives. FSSAI certified.",
       buyNow: "Buy Now",
       whatsapp: "Order via WhatsApp",
     },
@@ -158,8 +157,7 @@ export const translations = {
     hero: {
       title: "ஆறுமுகா",
       subtitle: "விதையில்லா புளிப்பு பேஸ்ட்",
-      description:
-        "பிரீமியம் தரம். பாதுகாப்பானது இல்லை. FSSAI சான்றளிக்கப்பட்டது.",
+      description: "பிரீமியம் தரம். FSSAI சான்றளிக்கப்பட்டது.",
       buyNow: "இப்போது வாங்க",
       whatsapp: "WhatsApp மூலம் ஆர்டர் செய்யுங்கள்",
     },
