@@ -24,10 +24,10 @@ const Hero = () => {
         ></div>
       </div>
 
-      <div className="container mx-auto px-4 py-16 md:py-24 relative z-10">
-        <div className="grid lg:grid-cols-[1fr_1.5fr] gap-12 items-center">
+      <div className="container mx-auto px-4 sm:px-6 py-16 md:py-24 relative z-10">
+        <div className="grid lg:grid-cols-[1fr_1.5fr] gap-8 lg:gap-12 items-center">
           {/* Left: Content */}
-          <div className="text-center lg:text-left space-y-8">
+          <div className="text-center lg:text-left space-y-6 sm:space-y-8">
             {/* Badge */}
             <div className="inline-flex items-center gap-2 bg-white/80 backdrop-blur-sm px-4 py-2 rounded-full shadow-md">
               <span className="text-green-600 font-bold">✓</span>
@@ -39,31 +39,30 @@ const Hero = () => {
             {/* Main Heading */}
             <div className="space-y-4">
               <h1
-                className={`text-5xl md:text-6xl lg:text-7xl font-extrabold text-gray-900 ${
+                className={`text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-gray-900 ${
                   language === "ta" ? "tamil" : "leading-tight"
                 }`}
-                style={language === "ta" ? { lineHeight: "2.2" } : {}}
+                style={
+                  language === "ta"
+                    ? {
+                        lineHeight: "1.5",
+                        marginBottom: "0.5rem",
+                      }
+                    : {}
+                }
               >
-                <span
-                  className="block"
-                  style={language === "ta" ? { marginBottom: "0.75rem" } : {}}
-                >
-                  {t.title}
-                </span>
-                <span
-                  className="block bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent"
-                  style={language === "ta" ? { marginTop: "0.5rem" } : {}}
-                >
+                <span className="block">{t.title}</span>
+                <span className="block bg-gradient-to-r from-primary-600 to-primary-800 bg-clip-text text-transparent mt-2">
                   {t.subtitle}
                 </span>
               </h1>
               <p
-                className={`text-xl md:text-2xl text-gray-700 max-w-xl mx-auto lg:mx-0 ${
+                className={`text-lg sm:text-xl md:text-2xl text-gray-700 max-w-xl mx-auto lg:mx-0 ${
                   language === "ta" ? "tamil" : "leading-relaxed"
                 }`}
                 style={
                   language === "ta"
-                    ? { lineHeight: "2.3", marginTop: "1.5rem" }
+                    ? { lineHeight: "1.6", marginTop: "1rem" }
                     : {}
                 }
               >

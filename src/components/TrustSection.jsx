@@ -8,12 +8,12 @@ const TrustSection = () => {
 
   return (
     <section className="py-16 md:py-24 bg-white">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4 sm:px-6">
         <div className="text-center mb-12">
-          <h2 className={`text-3xl md:text-4xl font-bold text-gray-900 mb-4 ${language === 'ta' ? 'tamil' : ''}`}>
+          <h2 className={`text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 ${language === 'ta' ? 'tamil' : ''}`}>
             {t.title}
           </h2>
-          <p className={`text-lg text-gray-600 max-w-2xl mx-auto ${language === 'ta' ? 'tamil' : ''}`}>
+          <p className={`text-base sm:text-lg text-gray-600 max-w-2xl mx-auto ${language === 'ta' ? 'tamil' : ''}`}>
             {t.subtitle}
           </p>
         </div>
@@ -25,7 +25,7 @@ const TrustSection = () => {
               className="bg-gray-50 rounded-xl p-6 text-center border border-gray-100 hover:shadow-lg transition-shadow"
             >
               <div className="text-5xl mb-4">{cert.icon}</div>
-              <h3 className={`text-lg font-semibold text-gray-900 mb-2 ${language === 'ta' ? 'tamil' : ''}`}>
+              <h3 className={`text-base sm:text-lg font-semibold text-gray-900 mb-2 ${language === 'ta' ? 'tamil' : ''}`}>
                 {cert.title}
               </h3>
               <p className={`text-sm text-gray-600 ${language === 'ta' ? 'tamil' : ''}`}>

@@ -9,8 +9,23 @@
 
   .tamil {
     @apply font-tamil;
-    line-height: 1.2 !important;
+    line-height: 1.5 !important;
     letter-spacing: 0.02em;
+    word-break: normal;
+    overflow-wrap: break-word;
+    hyphens: none;
+  }
+  
+  @media (max-width: 640px) {
+    .tamil {
+      line-height: 1.4 !important;
+    }
+    
+    /* Ensure containers don't overflow on mobile */
+    .container {
+      max-width: 100%;
+      overflow-x: hidden;
+    }
   }
 }
 

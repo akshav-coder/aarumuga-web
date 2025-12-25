@@ -8,12 +8,12 @@ const Process = () => {
 
   return (
     <section className="py-16 md:py-24 bg-gradient-to-b from-gray-50 to-white">
-      <div className="container mx-auto px-4">
+      <div className="container mx-auto px-4 sm:px-6">
         <div className="text-center mb-12">
-          <h2 className={`text-3xl md:text-4xl font-bold text-gray-900 mb-4 ${language === 'ta' ? 'tamil' : ''}`}>
+          <h2 className={`text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 ${language === 'ta' ? 'tamil' : ''}`}>
             {t.title}
           </h2>
-          <p className={`text-lg text-gray-600 max-w-2xl mx-auto ${language === 'ta' ? 'tamil' : ''}`}>
+          <p className={`text-base sm:text-lg text-gray-600 max-w-2xl mx-auto ${language === 'ta' ? 'tamil' : ''}`}>
             {t.subtitle}
           </p>
         </div>
@@ -29,7 +29,7 @@ const Process = () => {
                   {step.number}
                 </div>
                 <div className="mt-8">
-                  <h3 className={`text-xl font-semibold text-gray-900 mb-3 ${language === 'ta' ? 'tamil' : ''}`}>
+                  <h3 className={`text-lg sm:text-xl font-semibold text-gray-900 mb-3 ${language === 'ta' ? 'tamil' : ''}`}>
                     {step.title}
                   </h3>
                   <p className={`text-gray-600 text-sm ${language === 'ta' ? 'tamil' : ''}`}>

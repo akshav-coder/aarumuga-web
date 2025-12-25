@@ -17,11 +17,11 @@ const Footer = () => {
 
   return (
     <footer className="bg-gray-900 text-gray-300 py-8">
-      <div className="container mx-auto px-4 text-center">
+      <div className="container mx-auto px-4 sm:px-6 text-center">
         <p className={`mb-2 ${language === 'ta' ? 'tamil' : ''}`}>
           {t.copyright}
         </p>
-        <p className="text-sm text-gray-500">
+        <p className={`text-sm text-gray-500 ${language === 'ta' ? 'tamil' : ''}`}>
           {t.tagline}
         </p>
       </div>
